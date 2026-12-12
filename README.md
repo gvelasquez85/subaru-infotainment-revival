@@ -13,6 +13,10 @@ A community research project to extend the useful life of the original Harman in
 
 The first milestone is much smaller: display a harmless custom screen through a supported application interface while parked. No such interface has yet been verified.
 
+## Visual evidence and project status
+
+This README is intentionally text-only. No screenshots, mockups, or photographs are included or referenced as evidence. The proposed applications are concepts, not screenshots of working software. No custom application has yet been displayed on the factory head unit. Future images will be added only when the corresponding sanitized files are available in this repository, and will be labeled as either observed factory screens or conceptual designs.
+
 ## Reference hardware
 
 2019 Subaru XV / Crosstrek, original 8-inch navigation-equipped Harman head unit. Software: Rel_UA.20.38.70. The Gen3.1 service literature lists the same software version, but regional hardware and binary compatibility remain unverified. Prior research on related units describes QNX and Qt; neither their exact versions nor binary compatibility have been independently established on this unit.
